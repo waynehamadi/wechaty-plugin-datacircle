@@ -1,0 +1,59 @@
+{
+  "name": "@datacircle/wechaty-plugin",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. A Wechaty plugin for Datacircle's open API. Chat commands list the GTM APIs and show the best plans for each API. Other commands search the plans and show the rank of a provider. You need no key.",
+  "keywords": [
+    "wechaty",
+    "wechaty-plugin",
+    "chatbot",
+    "gtm",
+    "gtm-apis",
+    "api",
+    "api-pricing",
+    "datacircle"
+  ],
+  "homepage": "https://datacircle.dev",
+  "bugs": {
+    "url": "https://github.com/waynehamadi/wechaty-plugin-datacircle/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waynehamadi/wechaty-plugin-datacircle.git"
+  },
+  "license": "MIT",
+  "author": "Datacircle <wayne@datacircle.dev> (https://datacircle.dev)",
+  "contributors": [
+    "Wayne Hamadi <wayne@datacircle.dev>"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node tests/bot.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "wechaty": ">=1.0.0 || >=2.0.0-0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "wechaty": "1.20.2",
+    "wechaty-puppet-mock": "1.18.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
